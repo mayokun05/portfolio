@@ -28,7 +28,7 @@ export const profile = {
   headline: 'Numbers that hold up. Compliance that passes audit.',
   about: [
     'I am a data analyst with 3+ years of experience building dashboards, data quality systems, survey datasets and automated reporting for government and enterprise organizations.',
-    'At Mshel Homes Limited, I analyzed household survey and customer service data in Excel, maintained a year-to-date client sentiment dataset, and ran quarterly KPI reviews of business units. Before that, I delivered Tableau and Excel analytics across 37 Nigerian states for the Federal Ministry of Health.',
+    'At Mshel Homes Limited, I analyze household survey and customer service data in Excel, maintain a year-to-date client sentiment dataset, and run quarterly KPI reviews of business units. Before that, I delivered Tableau and Excel analytics across 36 Nigerian states and the FCT for the Federal Ministry of Health.',
     'I also led regulatory compliance in Nigeria’s upstream oil and gas sector. I took a company through NCDMB and NipeX registration and audits, with a 100% compliance rating and zero non-compliance findings.',
     'My approach is the same in every sector: find what is broken in the data, fix it at the source, and write the method down so the next person can repeat it.',
   ],
@@ -41,7 +41,7 @@ export const serviceLines: readonly ServiceLine[] = [
     summary: 'Dashboards, survey analysis and data quality reviews for Nigeria\u2019s Federal Ministry of Health, a real estate group and financial services firms.',
     stats: [
       { value: '22%', label: 'cost reduction from operational analysis' },
-      { value: '100%', label: 'state accuracy target met, 37 of 37 states' },
+      { value: '100%', label: 'accuracy target met in 36 states and the FCT' },
       { value: '9,348+', label: 'national health records quality-reviewed' },
     ],
     skillGroups: [
