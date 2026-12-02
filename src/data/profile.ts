@@ -25,7 +25,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/mayokun-adeniran-05ama/',
   medium: 'https://medium.com/@adeniranmayo01',
   formspreeId: 'xoqgyooe',
-  headline: 'Numbers that hold up. Compliance that passes audit.',
+  headline: 'Dashboards with numbers that hold up.',
   about: [
     'I am a data analyst with 3+ years of experience building dashboards, data quality systems, survey datasets and automated reporting for government and enterprise organizations.',
     'At Mshel Homes Limited, I analyze household survey and customer service data in Excel, maintain a year-to-date client sentiment dataset, and run quarterly KPI reviews of business units. Before that, I delivered Tableau and Excel analytics across 36 Nigerian states and the FCT for the Federal Ministry of Health.',
